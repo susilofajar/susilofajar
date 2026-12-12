@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1D4687,50:2457A7,100:1D4687&height=175&section=header&text=SUSILO%20M.%20FAJAR&fontSize=40&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn&desc=WEB%20DEVELOPER%20%7C%20IT%20SUPPORT%20%7C%20NETWORK%20ADMINISTRATOR&descAlignY=63&descSize=13&descColor=E5E7EB" width="100%"/>
 
-<img src="https://susilofajar.my.id/media/images/profile.png"
+<img src="https://susilofajar.my.id/media/images/profile.jpg](https://res.cloudinary.com/arvasphv/image/upload/v1796905848/portfolio_assets/profile.jpg)"
 width="150"
 height="150"
 alt="Susilo Mawahibul Fajar"/>
