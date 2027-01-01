@@ -17,7 +17,7 @@ alt="Typing Animation"/>
 <a href="https://susilofajar.my.id">
   <img src="https://img.shields.io/badge/Website-2457A7?style=flat-square&logo=googlechrome&logoColor=FFFFFF" alt="Website" />
 </a>
-<a href="https://susilofajar.my.id/media/resume/CV_ATS_SUSILO%20MAWAHIBUL%20FAJAR.pdf">
+<a href="https://susilofajar.my.id/media/resume/CV_SUSILOMAWAHIBULFAJAR.pdf">
   <img src="https://img.shields.io/badge/Preview_CV-171717?style=flat-square&logo=readthedocs&logoColor=FFFFFF" alt="Preview CV" />
 </a>
 <a href="https://linkedin.com/in/susilo-mawahibul-fajar">
